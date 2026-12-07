@@ -11,135 +11,145 @@
 
 # `< Vivek Bhange />`
 
-### Full-Stack AI Engineer · AI Agents · Web Apps · 3D & WebGL
+### One engineer · AI + web + 3D · from the database to the last pixel
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=750&lines=I+build+AI+products+and+the+web+around+them;AI+Agents+%2B+Full+Stack+%2B+3D+%3D+My+Stack;Open+for+freelance+%E2%80%94+worldwide;Audits+%C2%B7+Consulting+%C2%B7+Development;Psst...+there+are+games+on+my+site+%F0%9F%8E%AE)](https://vivekbhange.tech)
-
-<br/>
-
-> 🚀 **Open for freelance projects, audits and technical consulting, for clients anywhere in the world.**
-
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=760&lines=I+build+the+AI+agent%2C+the+app+around+it%2C+and+the+3D+world+it+lives+in.;Then+I+ship+it+to+the+cloud.;Yes%2C+one+person.+No%2C+I+don't+sleep+much.;My+portfolio+has+an+arcade.+Go+on%2C+beat+my+score.)](https://vivekbhange.tech)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vivekbhange.tech-FF4081?style=for-the-badge&logo=firefox&logoColor=white)](https://vivekbhange.tech)
-[![Hire me](https://img.shields.io/badge/Hire_Me-Services-00C853?style=for-the-badge&logo=handshake&logoColor=white)](https://vivekbhange.tech/services/)
+[![Hire me](https://img.shields.io/badge/Hire_Me-Open_for_freelance-00C853?style=for-the-badge&logo=handshake&logoColor=white)](https://vivekbhange.tech/services/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek-bhange/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivekbhange2003@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-View%20CV-00C853?style=for-the-badge&logo=readthedocs&logoColor=white)](https://vivekbhange.tech/assets/cv/resume.pdf)
-[![Profile Views](https://komarev.com/ghpvc/?username=iamvivek1999&color=00f5ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/iamvivek1999)
+[![Profile Views](https://komarev.com/ghpvc/?username=vivek-bhange&color=00f5ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/vivek-bhange)
 
 </div>
 
 ---
 
-<img align="right" alt="Coding" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+<div align="center">
+
+### `▶ the showreel`
+
+<a href="https://vivekbhange.tech/work/"><img src="assets/showreel.webp" alt="Showreel: The Solvane 3D hotel, a 3D product configurator, a cinematic WebGL scroll, Vivek's Square multiplayer world, the arcade, and 13 Claude Code skill packs" width="820"/></a>
+
+<sub>Everything above runs in a browser tab. Click it to see the case studies.</sub>
+
+</div>
+
+---
 
 ## `whoami`
 
 ```python
 vivek = {
-    "name"      : "Vivek Bhange",
-    "role"      : "Full-Stack AI Engineer @ Monsoonfish",
-    "location"  : "Pune, India 🇮🇳  (works worldwide)",
-    "builds"    : ["AI agents", "Full-stack apps", "3D & WebGL", "Cloud"],
-    "offers"    : ["Development", "Audits", "Technical consulting"],
-    "open_src"  : "13 Claude Code skill packs + 7 browser tools",
-    "available" : True  # freelance, anywhere 🌍
+    "role"      : "Full-Stack AI Engineer",
+    "superpower": "AI + web + 3D, built by the same pair of hands",
+    "builds"    : ["AI agents", "full-stack apps", "3D & WebGL worlds", "cloud plumbing"],
+    "also_does" : ["audits", "technical consulting"],
+    "based_in"  : "Pune, India 🇮🇳",
+    "works_with": "anyone, anywhere 🌍",
+    "side_quest": "an arcade of original browser games",
+    "available" : True,   # for freelance. say hi.
 }
 ```
 
-<br clear="right"/>
+---
+
+## `🏙️ my portfolio is a place, not a page`
+
+<div align="center">
+
+<a href="https://square.vivekbhange.tech/"><img src="https://vivekbhange.tech/uploads/home-square.webp" width="420" alt="Vivek's Square, a 3D town square where visitors walk around together"/></a>
+
+**Vivek's Square** is a live 3D town square. Everyone on the site walks around together, waves, and challenges strangers to duels.
+
+[![In the Square now](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fvivekbhange.tech%2Fapi%2Fsquare%2Ftoday&query=%24.here&label=walking%20around%20right%20now&color=00C853&style=flat-square&cacheSeconds=300)](https://square.vivekbhange.tech/)
+[![Visitors today](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fvivekbhange.tech%2Fapi%2Fsquare%2Ftoday&query=%24.visitors&label=visitors%20today&color=00F5FF&style=flat-square&cacheSeconds=300)](https://square.vivekbhange.tech/)
+[![Countries today](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fvivekbhange.tech%2Fapi%2Fsquare%2Ftoday&query=%24.countryCount&label=countries%20today&color=FF4081&style=flat-square&cacheSeconds=300)](https://square.vivekbhange.tech/)
+
+<sub>These numbers are live from the Square's own server.</sub>
+
+</div>
 
 ---
 
-## `🧭 Choose your path`
+## `🧭 choose your path`
 
 <details>
-<summary><b>💼 I want to hire you</b></summary>
+<summary><b>💼 "I have a project"</b>: what I can build for you</summary>
 <br/>
 
-| Service | What you get |
-|---|---|
-| 🤖 [AI agents & LLM apps](https://vivekbhange.tech/services/ai-agents/) | Assistants over your docs, agents that call your APIs |
-| 🧱 [Full-stack web apps](https://vivekbhange.tech/services/full-stack/) | Next.js, React, Node, sign-in, payments, tests |
-| 🧊 [3D & WebGL](https://vivekbhange.tech/services/creative-3d/) | Three.js configurators, tours, cinematic sites |
-| ☁️ [Cloud & DevOps](https://vivekbhange.tech/services/cloud-devops/) | AWS, Docker, CI/CD, Cloudflare Workers |
-| 🔍 [Audits](https://vivekbhange.tech/services/audits/) | Speed, SEO, accessibility, security, code |
-| 🧠 [Consulting](https://vivekbhange.tech/services/consulting/) | Stack decisions, AI plans, project rescue |
+| | Service | In one line |
+|---|---|---|
+| 🤖 | [AI agents & LLM apps](https://vivekbhange.tech/services/ai-agents/) | Assistants that answer from your docs, agents that call your APIs |
+| 🧱 | [Full-stack web apps](https://vivekbhange.tech/services/full-stack/) | Sign-in, payments, a real database, tests. The whole thing. |
+| 🧊 | [3D & WebGL](https://vivekbhange.tech/services/creative-3d/) | Configurators, tours, cinematic sites that still run on a phone |
+| ☁️ | [Cloud & DevOps](https://vivekbhange.tech/services/cloud-devops/) | So it ships, and stays up |
+| 🔍 | [Audits](https://vivekbhange.tech/services/audits/) | Why your site is slow, invisible to Google, or one bug from a bad day |
+| 🧠 | [Consulting](https://vivekbhange.tech/services/consulting/) | A second opinion before you make the expensive decision |
 
-👉 **[Start a project](https://vivekbhange.tech/services/#contact)**
+👉 **[Tell me about it](https://vivekbhange.tech/services/#contact)**
 </details>
 
 <details>
-<summary><b>🛠️ I'm a developer, show me code</b></summary>
+<summary><b>🛠️ "Show me code"</b>: open source</summary>
 <br/>
 
-- 🧩 **[13 Claude Code skill packs](https://github.com/vivekbhange-hub)**: 80 skills and 36 agents that check a repo before you ship
-- 🔴 **[AI Traffic Classifier](https://github.com/iamvivek1999/AI-Traffic-Classifier)**: live packet capture with ML attack detection
-- 🟣 **[NetraInvest](https://github.com/iamvivek1999/NetraInvest)**: MERN + Polygon crowdfunding with milestone-based releases
-- 🧰 **[Free browser tools](https://vivekbhange.tech/tools/)**: PDF, image, Markdown, HTML, dev tools, page speed. Nothing uploaded.
+<a href="https://github.com/vivekbhange"><img src="https://vivekbhange.tech/uploads/oss-skill-packs.webp" width="420" alt="13 Claude Code skill packs, 80 skills, 36 agents"/></a>
+
+- 🧩 **[13 Claude Code skill packs](https://github.com/vivekbhange)**: 80 skills and 36 agents that check your repo before you ship
+- 🧰 **[7 browser tools](https://vivekbhange.tech/tools/)**: PDF, image, Markdown, HTML, dev tools, page speed. Your files never leave your device.
+- 🔴 **[AI Traffic Classifier](https://github.com/vivek-bhange/AI-Traffic-Classifier)**: catches network attacks live with ML
+- 🟣 **[NetraInvest](https://github.com/vivek-bhange/NetraInvest)**: crowdfunding where the money is released milestone by milestone, on-chain
 </details>
 
 <details>
-<summary><b>🎮 I just want to play</b></summary>
+<summary><b>🎮 "I'm just here to procrastinate"</b>: the arcade</summary>
 <br/>
 
-My site has an **[arcade of original browser games](https://vivekbhange.tech/arcade/)**, some you can play online with friends, and a **[live 3D town square](https://square.vivekbhange.tech/)** where everyone visiting walks around together.
+<a href="https://vivekbhange.tech/arcade/"><img src="https://vivekbhange.tech/uploads/home-arcade.webp" width="420" alt="The arcade: original browser games"/></a>
+
+Original browser games I made, from **[Chai Sort](https://vivekbhange.tech/arcade/chai-sort/)** to **[Kabaddi Dash](https://vivekbhange.tech/arcade/duel/kabaddi-dash/)**, and some you can play online against a friend. No download, no sign-up.
+
+👉 **[Enter the arcade](https://vivekbhange.tech/arcade/)**
 </details>
 
 <details>
-<summary><b>📖 I'd rather read</b></summary>
+<summary><b>📖 "I'd rather read"</b>: latest from the blog</summary>
 <br/>
 
-Notes from building AI agents, Supabase apps, CI and 3D on the web: **[vivekbhange.tech/blog](https://vivekbhange.tech/blog/)**
+<!-- BLOG:START -->
+- [I turned my 3D portfolio into one cinematic scroll](https://vivekbhange.tech/blog/i-turned-my-3d-portfolio-into-one-cinematic-scroll/) <sub>· 04 Dec 2026</sub>
+- [I built a way to compress a photo to 50 KB without uploading it anywhere](https://vivekbhange.tech/blog/image-tools-that-never-upload-your-photos/) <sub>· 03 Dec 2026</sub>
+- [I built PDF tools that still work with your Wi-Fi off](https://vivekbhange.tech/blog/pdf-tools-that-never-upload-your-files/) <sub>· 01 Dec 2026</sub>
+- [What shipping thirteen Claude Code skill packs taught me about CI](https://vivekbhange.tech/blog/what-shipping-thirteen-claude-code-skill-packs-taught-me-about-ci/) <sub>· 14 Nov 2026</sub>
+- [I turned my portfolio into a town square you walk around with the other visitors](https://vivekbhange.tech/blog/i-turned-my-portfolio-into-a-town-square/) <sub>· 08 Nov 2026</sub>
+<!-- BLOG:END -->
+
+<sub>This list updates itself every morning from my blog's feed.</sub>
 </details>
 
 ---
 
-## `⚡ Featured Work`
+## `⚡ featured work`
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏨 The Solvane
-A cinematic 3D hotel you walk through before you book.
+<a href="https://vivekbhange.tech/work/the-solvane/"><img src="https://vivekbhange.tech/uploads/the-solvane.webp" alt="The Solvane"/></a>
+
+**🏨 The Solvane**: a hotel you walk through before you book. Take the lift, walk the corridors, see the room at sunset.
 
 `Three.js` `React Three Fiber` `WebGL`
 
-[![Case study](https://img.shields.io/badge/Case_Study-Read-FF4081?style=flat&logo=googlechrome&logoColor=white)](https://vivekbhange.tech/work/the-solvane/)
-
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🧩 Claude Code Skill Packs
-13 open-source packs that check your repo before you ship.
+<a href="https://vivekbhange.tech/work/taglens/"><img src="https://vivekbhange.tech/uploads/taglens.webp" alt="TagLens"/></a>
 
-`Claude Code` `Python` `CI`
+**🏷️ TagLens**: why does your photo get an "AI info" label? Find out without uploading it.
 
-[![Repos](https://img.shields.io/badge/GitHub-vivekbhange--hub-181717?style=flat&logo=github)](https://github.com/vivekbhange-hub)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🏙️ Vivek's Square
-A live multiplayer 3D portfolio: wave, chat and duel strangers.
-
-`Three.js` `WebSockets` `Durable Objects`
-
-[![Case study](https://img.shields.io/badge/Case_Study-Read-FF4081?style=flat&logo=googlechrome&logoColor=white)](https://vivekbhange.tech/work/viveks-square/)
-
-</td>
-<td width="50%">
-
-### 🏷️ TagLens
-Why does a photo get an "AI info" label? Find out, without uploading it.
-
-`C2PA` `EXIF` `Browser-only`
-
-[![Case study](https://img.shields.io/badge/Case_Study-Read-FF4081?style=flat&logo=googlechrome&logoColor=white)](https://vivekbhange.tech/work/taglens/)
+`C2PA` `EXIF` `runs in your browser`
 
 </td>
 </tr>
@@ -147,7 +157,7 @@ Why does a photo get an "AI info" label? Find out, without uploading it.
 
 ---
 
-## `🛠 Tech Arsenal`
+## `🛠 tech arsenal`
 
 <div align="center">
 
@@ -168,33 +178,23 @@ Why does a photo get an "AI info" label? Find out, without uploading it.
 
 ---
 
-## `📊 GitHub Stats`
+## `📊 github stats`
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamvivek1999&theme=tokyonight" height="180"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamvivek1999&theme=tokyonight" height="180"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iamvivek1999&bg_color=0d1117&color=00f5ff&line=00f5ff&point=ffffff&area=true&hide_border=true" width="900"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivek-bhange&theme=tokyonight" width="100%" alt="GitHub contributions"/>
 
 </div>
 
 ---
 
-## `📡 Let's Build Something`
-
 <div align="center">
 
-Got an idea, a slow site or a stuck project? **Let's talk.**
-
-<br/>
+### `📡 got an idea, a slow site or a stuck project?`
 
 [![Start a project](https://img.shields.io/badge/Start_a_Project-00C853?style=for-the-badge&logo=rocket&logoColor=white)](https://vivekbhange.tech/services/#contact)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek-bhange/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/vivekbhange/)
+[![Play a game first](https://img.shields.io/badge/🎮_Or_play_a_game_first-7C3AED?style=for-the-badge)](https://vivekbhange.tech/arcade/)
 
-<br/>
-
-<sub>Crafted by Vivek Bhange · Pune · <a href="https://vivekbhange.tech">vivekbhange.tech</a></sub>
+<sub>Made in Pune by Vivek Bhange · <a href="https://vivekbhange.tech">vivekbhange.tech</a></sub>
 
 </div>
