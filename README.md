@@ -118,11 +118,11 @@ Original browser games I made, from **[Chai Sort](https://vivekbhange.tech/arcad
 <br/>
 
 <!-- BLOG:START -->
+- [I built a contrast checker that tells you how to fix the colour, not just that it fails](https://vivekbhange.tech/blog/a-contrast-checker-that-fixes-the-colour/) <sub>· 10 Dec 2026</sub>
+- [I built a favicon generator that makes the whole set without uploading your logo](https://vivekbhange.tech/blog/every-favicon-from-one-image/) <sub>· 10 Dec 2026</sub>
+- [I built a QR code generator whose codes never expire](https://vivekbhange.tech/blog/qr-codes-that-never-expire/) <sub>· 10 Dec 2026</sub>
+- [I built an SVG optimizer that never runs the SVG you give it](https://vivekbhange.tech/blog/smaller-safer-svgs-in-the-browser/) <sub>· 10 Dec 2026</sub>
 - [I turned my 3D portfolio into one cinematic scroll](https://vivekbhange.tech/blog/i-turned-my-3d-portfolio-into-one-cinematic-scroll/) <sub>· 04 Dec 2026</sub>
-- [I built a way to compress a photo to 50 KB without uploading it anywhere](https://vivekbhange.tech/blog/image-tools-that-never-upload-your-photos/) <sub>· 03 Dec 2026</sub>
-- [I built PDF tools that still work with your Wi-Fi off](https://vivekbhange.tech/blog/pdf-tools-that-never-upload-your-files/) <sub>· 01 Dec 2026</sub>
-- [What shipping thirteen Claude Code skill packs taught me about CI](https://vivekbhange.tech/blog/what-shipping-thirteen-claude-code-skill-packs-taught-me-about-ci/) <sub>· 14 Nov 2026</sub>
-- [I turned my portfolio into a town square you walk around with the other visitors](https://vivekbhange.tech/blog/i-turned-my-portfolio-into-a-town-square/) <sub>· 08 Nov 2026</sub>
 <!-- BLOG:END -->
 
 <sub>This list updates itself every morning from my blog's feed.</sub>
