@@ -118,11 +118,11 @@ Original browser games I made, from **[Chai Sort](https://vivekbhange.tech/arcad
 <br/>
 
 <!-- BLOG:START -->
+- [Seven questions to ask before you pay for a 3D product configurator](https://vivekbhange.tech/blog/questions-to-ask-before-you-buy-a-3d-product-configurator/) <sub>· 23 Dec 2026</sub>
 - [I built a contrast checker that tells you how to fix the colour, not just that it fails](https://vivekbhange.tech/blog/a-contrast-checker-that-fixes-the-colour/) <sub>· 10 Dec 2026</sub>
 - [I built a favicon generator that makes the whole set without uploading your logo](https://vivekbhange.tech/blog/every-favicon-from-one-image/) <sub>· 10 Dec 2026</sub>
 - [I built a QR code generator whose codes never expire](https://vivekbhange.tech/blog/qr-codes-that-never-expire/) <sub>· 10 Dec 2026</sub>
 - [I built an SVG optimizer that never runs the SVG you give it](https://vivekbhange.tech/blog/smaller-safer-svgs-in-the-browser/) <sub>· 10 Dec 2026</sub>
-- [I turned my 3D portfolio into one cinematic scroll](https://vivekbhange.tech/blog/i-turned-my-3d-portfolio-into-one-cinematic-scroll/) <sub>· 04 Dec 2026</sub>
 <!-- BLOG:END -->
 
 <sub>This list updates itself every morning from my blog's feed.</sub>
